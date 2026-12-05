@@ -18,12 +18,30 @@
         "type": "highlighted"
     },
     {
+        "id": "octavussoffice",
+        "title": "Octavus's Office",
+        "description": "A <span class=\"hl-text\">dialogue-centered game</span> focusing on navigating through dialogue choices to help your clients to resolve the conflicts in their mind. <br><br>Did dialogue design, adapting an existing code to suit the game, BGM and SFX. \nMade for Checkpoint Game Jam in 2 weeks.",
+        "coverImage": "assets/images/cover-images/octavussoffice_cover.png",
+        "coverAlt": "Octavus's Office cover image",
+        "content": "assets/data/project-blogs/octavussoffice.md",
+        "type": "regular"
+    },
+    {
         "id": "singularity",
         "title": "Singularity",
-        "description": "A <span class=\"hl-text\">puzzle game</span> with a unsettling horror and dystopian vibe. Using the rules given, you have to deduce the number of people present, rejecting singularity (less than 2 people). <span class=\"hl-text\">Proudest game so far</span>. <br><br>Made for Brackeys Game Jam 2026.2 in a week.",
+        "description": "A <span class=\"hl-text\">puzzle game</span> with a unsettling horror and dystopian vibe. Using the rules given, you have to deduce the number of people present, rejecting singularity (less than 2 people). <br><br>Made for Brackeys Game Jam 2026.2 in a week.",
         "coverImage": "assets/images/cover-images/singularity_cover.png",
         "coverAlt": "Singularity cover image",
         "content": "assets/data/project-blogs/singularity.md",
+        "type": "regular"
+    },
+    {
+        "id": "wizardoffortune",
+        "title": "Wizard Of Fortune",
+        "description": "A <span class=\"hl-text\">puzzle card game</span> where you gain luck when your cards sum up to the given lucky number and loses if you keep staying there, so you have to change the lucky number using golden cards. <br><br>Did the spritework, game prototype, and the <span class=\"hl-text\">HLSL</span> shader for the background, BGM and SFX. \nMade for Unity Game Jam using <span class=\"hl-text\">Unity</span> in a week.",
+        "coverImage": "assets/images/cover-images/wizardoffortune_cover.png",
+        "coverAlt": "Wizard Of Fortune cover image",
+        "content": "assets/data/project-blogs/wizardoffortune.md",
         "type": "regular"
     },
     {
